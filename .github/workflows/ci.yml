@@ -64,9 +64,9 @@ jobs:
   image:
     needs: test
     runs-on: ubuntu-latest
-    # Инцидент 1: у задания пока нет права записи пакетов в GHCR.
     permissions:
       contents: read
+      packages: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
